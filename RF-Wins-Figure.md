@@ -1,1 +1,1 @@
-Figure 3b: 
+Figure 3b: Performance comparison of a DF and a DN: DF in red; DN in blue. The DN has a specific parametric architecture using 1 hidden layer with 4 nodes. The y-axis is training set sample size n; the y-axis is classification error _L(g)_.
