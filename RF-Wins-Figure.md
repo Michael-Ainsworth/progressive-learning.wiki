@@ -2,4 +2,4 @@ To demonstrate this relationship, we generated simulation data using the sparse 
 
 ![](https://i.postimg.cc/FsXRDRWG/dnn-4hn-3bs-10iters-rf-overlay-FINAL-30000.png)
 
-Figure 3b: Performance comparison of a DF and a DN: DF in red; DN in blue. The DN has a specific parametric architecture using 1 hidden layer with 4 nodes. At large enough sample sizes, DF produces a lower classification error than DN. The y-axis is training set sample size _n_; the y-axis is classification error _L(g)_.
+Figure 3b: Performance comparison of a DF and a DN on the sparse parity distribution: DF in red; DN in blue. Sparse parity uses parameters _p_ = 14 and _p*_ = 3. The DN has a specific parametric architecture using 1 hidden layer with 4 nodes. At large enough sample sizes, DF produces a lower classification error than DN. The y-axis is training set sample size _n_; the y-axis is classification error _L(g)_.
